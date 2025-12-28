@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Мета-теги для корректного отображения страницы -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Подключение внешней таблицы стилей -->
+    <link href="styles.css" rel="stylesheet" type="text/css">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Шапка сайта с логотипами и кнопкой регистрации -->
+    <div class="header">
+        <!-- Логотип Diamond Studio Games слева -->
+        <div class="dsg-logo"> 
+            <a href="https://diamondstudiogames.ru/">
+                <img src="images/dsg_logo.png" style="width: 75px; height: 75px; float: left">
+            </a>
+         </div>
+        <!-- Логотип GitHub справа -->
+        <div class="github">  
+            <a href="https://github.com/diamondstudiogames/circle-shot/releases">
+                <img src="images/github-mark-white.png" style="width: 75px; height: 75px; float: right;">
+            </a>
+        </div>
+        <!-- Кнопки в центре header -->
+        <div class="header-buttons">
+            <!-- Кнопка Telegram -->
+            <a href="https://t.me/dsgames31" class="header-btn telegram-btn">
+                <svg class="header-btn-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.13-.31-1.09-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/>
+                </svg>
+            </a>
+            <!-- Кнопка перехода к форме регистрации -->
+            <a href="#sectionreg" class="header-btn reg"> registration</a>
+            <!-- Кнопка с mad-person -->
+            <a href="#" class="header-btn mad-person-btn">
+                <img src="images/mad-person.png" alt="Mad Person" class="header-btn-icon">
+            </a>
+        </div> 
+    </div>
+    
+    <!-- Блок приветствия с фоновым изображением -->
+    <div class="welcome"></div>
+    
+    <!-- Главный заголовок "TOURNAMENTS" -->
+    <div class="welcome-main-text"> TOURNAMENTS </div>
+    
+    <!-- Дополнительный текст "ON" -->
+    <div class="welcome-text"> ON </div>
+    
+    <!-- Фоновое изображение для секции регистрации -->
+    <div class="registration-background"> </div>
+    
+    <!-- Логотип Circle Shot -->
+    <div class="logo"> <img src="images/cs-logo.png" style="position: relative; height: 140%; width: 60%; left: 350px"> </div>
+    
+    <!-- Декоративные изображения для визуального оформления -->
+    <div> 
+        <img src="images/mad-person.png" class="exposition1"> 
+        <img src="images/aka.png" class="exposition2">
+        <img src="images/nerd.png" class="exposition3">
+        <img src="images/gun.png" class="exposition4">
+    </div>
+    
+    <!-- Форма регистрации на турнир -->
+    <div class="form"> 
+        <section id="sectionreg">
+            <!-- Заголовок формы регистрации -->
+            <div class="text-container"> 
+                <p class="text">REGISTRATION</p>
+            </div>
+            <!-- Контейнер с полями формы -->
+            <div class="form-content">
+                <div class="responsive-form">
+                    <form>
+                        <!-- Поле ввода имени -->
+                        <label>Name:</label>
+                        <input class="form-input" type="text" id="fname" name="fname" placeholder="Enter your name for contact">
+
+                        <!-- Выпадающий список выбора страны -->
+                        <label for="country">Country:</label>
+                        <select id="country" name="country" class="form-input form-select">
+                            <option value="">Select your country</option>
+                            <option value="Russia">🇷🇺 Russia</option>
+                            <option value="Ukraine">🇺🇦 Ukraine</option>
+                            <option value="Other...">🇺🇳 Other...</option>
+                        </select>
+
+                        <!-- Поле ввода Telegram username -->
+                        <label>Telegram Username:</label>
+                        <input class="form-input" type="text" id="lname" name="lname" placeholder="@YourUN">
+
+                        <!-- Checkbox -->
+                        <div class="checkbox-container">
+                            <input type="checkbox" id="first-time" name="first-time" class="form-checkbox">
+                            <label for="first-time" class="checkbox-label">
+                                <span class="checkbox-text">This is my first time participating</span>
+                                <span class="checkbox-welcome">Welcome</span>
+                            </label>
+                        </div>
+                    </form>
+                </div>
+                <!-- Изображения справа от формы -->
+                <div class="form-images">
+                    <img src="images/image(1).png" alt="Character" class="form-character">
+                    <img src="images/connection.png" alt="Connection" class="form-connection">
+                    <button type="submit" class="submit-btn">Submit</button>
+                </div>
+            </div>
+        </section> 
+    </div>
+    
+    <!-- Footer сайта -->
+    <footer class="footer">
+        <div class="footer-content">
+            <!-- Логотип Diamond Studio Games -->
+            <div class="footer-logo">
+                <img src="images/dsg_logo.png" alt="Diamond Studio Games" class="footer-logo-img">
+                <div class="footer-brand">
+                    <span class="footer-brand-line1">Diamond</span>
+                    <span class="footer-brand-line2">Studio <span class="footer-brand-games">GAMES</span></span>
+                </div>
+            </div>
+            <!-- Текст справа внизу -->
+            <div class="footer-text">
+                We'll insert the information here later.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+
